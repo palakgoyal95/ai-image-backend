@@ -1,0 +1,10 @@
+[Unit]
+Description=Run temporary file cleanup every hour
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+Unit=cleanup-temp-files.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,10 @@
+Django
+djangorestframework
+django-cors-headers
+APScheduler
+gunicorn
+requests
+Pillow
+numpy
+opencv-python-headless
+whitenoise

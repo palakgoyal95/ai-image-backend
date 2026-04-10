@@ -1,0 +1,11 @@
+[Unit]
+Description=Cleanup temporary AI image files
+After=network.target
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+WorkingDirectory=/srv/ai-image-backend
+EnvironmentFile=/srv/ai-image-backend/.env
+ExecStart=/srv/ai-image-backend/.venv/bin/python manage.py cleanup_temp_files --max-age 3600
